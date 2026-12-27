@@ -25,4 +25,4 @@ Web-based application by Naim Rahman (BSc EEE, Dhaka International University).
 - More projects: https://nrnaim.com
 
 ---
-Built by [Naim Rahman](https://nrnaim.com) · [GitHub @nrnaim-info](https://github.com/nrnaim-info)
+Built by [Naim Rahman](https://nrnaim.com) · [GitHub @nrnaimx](https://github.com/nrnaimx)
